@@ -1,0 +1,28 @@
+# Ignore large model weights
+yolov4.weights
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Ignore virtual environment
+venv/
+env/
+ENV/
+
+# Ignore IDE files
+.vscode/
+.idea/
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
+
+# Ignore test images
+test_images/
+*.jpg
+*.jpeg
+*.png
